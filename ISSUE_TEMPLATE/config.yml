@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions and help
+    url: https://github.com/prospecdesign/judith/discussions
+    about: Ask how to install, configure or use our projects.
+  - name: 🔒 Security vulnerability
+    url: https://github.com/prospecdesign/.github/blob/main/SECURITY.md
+    about: Report privately — please do not open a public issue.
