@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://prospecdesign.com">
+  <a href="https://judith.prospecdesign.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="banner-escuro.png">
       <source media="(prefers-color-scheme: light)" srcset="banner-claro.png">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://prospecdesign.com"><img src="https://img.shields.io/badge/website-prospecdesign.com-c99b48" alt="Website"></a>
+  <a href="https://judith.prospecdesign.com"><img src="https://img.shields.io/badge/website-judith.prospecdesign.com-c99b48" alt="Website"></a>
   <a href="https://github.com/prospecdesign/judith"><img src="https://img.shields.io/github/stars/prospecdesign/judith?style=flat&label=JUDITH%20stars&color=cd2026" alt="JUDITH stars"></a>
   <a href="https://github.com/prospecdesign/judith/discussions"><img src="https://img.shields.io/badge/community-discussions-3b5bdb" alt="Discussions"></a>
   <img src="https://img.shields.io/badge/based%20in-Austin%2C%20Texas-555" alt="Austin, Texas">
@@ -47,7 +47,7 @@ After many months of real, daily use, we decided to open it to everyone.
 
 ### 🔗 Learn more
 
-- 🌐 Website — [prospecdesign.com](https://prospecdesign.com)
+- 🌐 Website — [judith.prospecdesign.com](https://judith.prospecdesign.com)
 - 📖 JUDITH docs — [github.com/prospecdesign/judith#documentation](https://github.com/prospecdesign/judith#documentation)
 - 💬 Questions and ideas — [JUDITH Discussions](https://github.com/prospecdesign/judith/discussions)
 - 🤝 Contributing — [CONTRIBUTING.md](https://github.com/prospecdesign/.github/blob/main/CONTRIBUTING.md) · [Code of Conduct](https://github.com/prospecdesign/.github/blob/main/CODE_OF_CONDUCT.md)
