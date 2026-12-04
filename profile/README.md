@@ -36,14 +36,13 @@ people who run real businesses. We open-source what we build when it can help ot
 
 JUDITH was **idealized by [Wellyton A. M.](https://github.com/wellyton5)**, founder of Prospec & Design.
 It was not born in a lab: it was built to run a real business. Since **2025**, Prospec & Design — a company
-registered in Texas, USA, co-founded by Wellyton and **Lissy** — has used JUDITH every day to send and track
+registered in Texas, USA — has used JUDITH every day to send and track
 invoices, follow up payments, answer customers, organize the schedule and keep the books in order.
 After many months of real, daily use, we decided to open it to everyone.
 
 | | |
 |---|---|
 | 💡 Idea and product | [Wellyton A. M.](https://github.com/wellyton5) — founder |
-| 🤝 Co-founder | Lissy — co-founder of Prospec & Design, daily user since day one |
 | 🏢 Proven at | Prospec & Design, Austin, Texas — in daily use since 2025 |
 
 ### 🔗 Learn more
@@ -65,8 +64,7 @@ tem **balão de voz**, fala **18 idiomas**, faz a **manutenção do PC** e se **
 Contribuições em português são bem-vindas.
 
 **Como tudo começou:** a JUDITH foi **idealizada por [Wellyton A. M.](https://github.com/wellyton5)**, fundador
-da Prospec & Design. Desde **2025** ela é usada todos os dias na própria empresa — registrada no Texas, EUA,
-e cofundada por Wellyton e **Lissy** — para emitir e acompanhar faturas, cobrar, atender clientes, organizar a
+da Prospec & Design. Desde **2025** ela é usada todos os dias na própria empresa — registrada no Texas, EUA — para emitir e acompanhar faturas, cobrar, atender clientes, organizar a
 agenda e manter as contas em dia. Depois de meses de uso real, decidimos abrir para o mundo.
 
 </details>
@@ -82,8 +80,7 @@ contabilidad, marketing), tiene **burbuja de voz**, habla **18 idiomas**, hace e
 y se **actualiza sola**. Las contribuciones en español son bienvenidas.
 
 **Cómo empezó todo:** JUDITH fue **ideada por [Wellyton A. M.](https://github.com/wellyton5)**, fundador de
-Prospec & Design. Desde **2025** se usa todos los días en la propia empresa — registrada en Texas, EE. UU., y
-cofundada por Wellyton y **Lissy** — para emitir y seguir facturas, cobrar, atender clientes, organizar la
+Prospec & Design. Desde **2025** se usa todos los días en la propia empresa — registrada en Texas, EE. UU. — para emitir y seguir facturas, cobrar, atender clientes, organizar la
 agenda y llevar las cuentas al día. Después de meses de uso real, decidimos abrirla al mundo.
 
 </details>
